@@ -1,6 +1,6 @@
 # Veille - Group Facebook Jobs & Stages - X
 
-Derniere mise a jour : 2026-12-24 12:16 CET  
+Derniere mise a jour : 2026-12-24 21:47 CET  
 Total offres analysees : 37 | Categorie 1 : 1 | Categorie 2 : 18
 
 Criteres : domaine IA/ML/robotique + role type AI/ML/Edge AI engineer (hors prompt engineer etc.) + stage 3 mois (12 a 14 semaines) + gratification >= 1500 EUR.
@@ -46,7 +46,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 1. Founding Forward Deployed Engineer
 
-**Entreprise** : Faber · **Type** : CDI · **Vu depuis** : 47 jours
+**Entreprise** : Faber · **Type** : CDI · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -59,7 +59,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 2. Stage de recherche 3A/4A – 4 à 6 mois
 
-**Entreprise** : BNP Paribas · **Type** : STAGE · **Vu depuis** : 47 jours
+**Entreprise** : BNP Paribas · **Type** : STAGE · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
@@ -71,7 +71,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 3. Stage R&D
 
-**Entreprise** : BNP Paribas CIB · **Type** : STAGE · **Vu depuis** : 47 jours
+**Entreprise** : BNP Paribas CIB · **Type** : STAGE · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -83,7 +83,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 4. Stages 4A
 
-**Entreprise** : Neolab · **Type** : CDI · **Vu depuis** : 47 jours
+**Entreprise** : Neolab · **Type** : CDI · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -95,7 +95,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 5. LLMs x Transition énergétique
 
-**Entreprise** : Revolt.eco · **Type** : CDI · **Vu depuis** : 47 jours
+**Entreprise** : Revolt.eco · **Type** : CDI · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -151,7 +151,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 10. stage 4-6 mois
 
-**Entreprise** : Je · **Type** : STAGE · **Vu depuis** : 46 jours
+**Entreprise** : Je · **Type** : STAGE · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
@@ -163,7 +163,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 11. Stage
 
-**Entreprise** : Cozycozy · **Type** : STAGE · **Vu depuis** : 46 jours
+**Entreprise** : Cozycozy · **Type** : STAGE · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
@@ -175,7 +175,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 12. Thèse
 
-**Entreprise** : Thèse · **Vu depuis** : 46 jours
+**Entreprise** : Thèse · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -185,7 +185,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 13. Interface Homme Machine / IA Vocale Conversationnelle
 
-**Entreprise** : Voodoo · **Vu depuis** : 46 jours
+**Entreprise** : Voodoo · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -196,7 +196,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 14. Software Engineering Intern (AI-native)
 
-**Vu depuis** : 46 jours
+**Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -207,7 +207,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 15. Stage 4A + Thèse
 
-**Entreprise** : Network Design · **Type** : STAGE · **Vu depuis** : 46 jours
+**Entreprise** : Network Design · **Type** : STAGE · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -218,7 +218,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 16. Stage 4 à 6 mois
 
-**Entreprise** : Thales Group · **Type** : STAGE · **Vu depuis** : 46 jours
+**Entreprise** : Thales Group · **Type** : STAGE · **Vu depuis** : 47 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
