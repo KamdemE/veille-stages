@@ -1,6 +1,6 @@
 # Veille - Group Facebook Jobs & Stages - X
 
-Derniere mise a jour : 2026-12-24 21:47 CET  
+Derniere mise a jour : 2026-12-25 13:03 CET  
 Total offres analysees : 37 | Categorie 1 : 1 | Categorie 2 : 18
 
 Criteres : domaine IA/ML/robotique + role type AI/ML/Edge AI engineer (hors prompt engineer etc.) + stage 3 mois (12 a 14 semaines) + gratification >= 1500 EUR.
@@ -33,7 +33,7 @@ Criteres : domaine IA/ML/robotique + role type AI/ML/Edge AI engineer (hors prom
 
 ### 1. ALAN - OFFRES DE STAGE 2A
 
-**Entreprise** : Alan · **Type** : STAGE · **Vu depuis** : 47 jours
+**Entreprise** : Alan · **Type** : STAGE · **Vu depuis** : 48 jours
 
 domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratification : 2800 EUR/mois OK
 
@@ -107,7 +107,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 6. AI Engineer
 
-**Entreprise** : VistIQ · **Type** : CDI · **Vu depuis** : 47 jours
+**Entreprise** : VistIQ · **Type** : CDI · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -119,7 +119,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 7. Tu hésites entre Mistral, Palantir ou Alan ?
 
-**Entreprise** : Ajua Labs. On · **Vu depuis** : 47 jours
+**Entreprise** : Ajua Labs. On · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -130,7 +130,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 8. Vocca is hiring a Founder Associate – 6-month…
 
-**Vu depuis** : 47 jours
+**Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -140,7 +140,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 9. Stages de Recherche
 
-**Entreprise** : Callyope · **Vu depuis** : 47 jours
+**Entreprise** : Callyope · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -151,7 +151,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 10. stage 4-6 mois
 
-**Entreprise** : Je · **Type** : STAGE · **Vu depuis** : 47 jours
+**Entreprise** : Je · **Type** : STAGE · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
@@ -163,7 +163,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 11. Stage
 
-**Entreprise** : Cozycozy · **Type** : STAGE · **Vu depuis** : 47 jours
+**Entreprise** : Cozycozy · **Type** : STAGE · **Vu depuis** : 48 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
@@ -230,7 +230,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 17. Ingénieur IA / Software
 
-**Entreprise** : San Francisco · **Type** : CDI · **Vu depuis** : 45 jours
+**Entreprise** : San Francisco · **Type** : CDI · **Vu depuis** : 46 jours
 
 - **Raisons** :
   - duree non precisee (attendu 3 mois / 12 a 14 semaines)
@@ -242,7 +242,7 @@ domaine IA/ML/robotique : OK · duree 3 mois / 12-14 semaines : OK · gratificat
 
 ### 18. Stage pré-thèse de 4 à 6 mois
 
-**Entreprise** : Meta · **Type** : STAGE · **Vu depuis** : 45 jours
+**Entreprise** : Meta · **Type** : STAGE · **Vu depuis** : 46 jours
 
 - **Raisons** :
   - duree 6 non conforme (attendu 3 mois / 12 a 14 semaines)
